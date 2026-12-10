@@ -1,0 +1,559 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Fest 2026</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f6fc;
+    color:#1e293b;
+}
+
+/* HEADER */
+
+header{
+    background:#111c3b;
+    color:white;
+    padding:22px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-size:25px;
+    letter-spacing:1px;
+}
+
+header span{
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:22px;
+    font-size:15px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+    min-height:440px;
+    background:linear-gradient(120deg,#101d45,#4338ca,#087eaa);
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.hero h2{
+    font-size:48px;
+    margin-bottom:18px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:30px;
+    line-height:1.7;
+}
+
+.btn{
+    display:inline-block;
+    background:#38bdf8;
+    color:#102044;
+    padding:14px 30px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+    transform:scale(1.05);
+}
+
+/* COMMON SECTION */
+
+section{
+    padding:65px 8%;
+}
+
+.heading{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.heading h2{
+    color:#172554;
+    font-size:32px;
+    margin-bottom:12px;
+}
+
+.heading p{
+    color:#64748b;
+}
+
+/* ABOUT */
+
+.about{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    background:white;
+}
+
+.about img{
+    width:45%;
+    height:280px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.about-text{
+    line-height:1.8;
+}
+
+.about-text h2{
+    color:#4338ca;
+    margin-bottom:15px;
+}
+
+/* EVENTS */
+
+.events{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:300px;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 5px 18px #cbd5e1;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:190px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:22px;
+}
+
+.card h3{
+    color:#4338ca;
+    margin-bottom:12px;
+}
+
+.card p{
+    color:#64748b;
+    line-height:1.6;
+}
+
+.card a{
+    display:inline-block;
+    margin-top:15px;
+    color:#2563eb;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* FEATURED EVENT */
+
+.featured{
+    background:linear-gradient(110deg,#172554,#4338ca);
+    color:white;
+    text-align:center;
+}
+
+.featured h2{
+    font-size:34px;
+    margin-bottom:18px;
+}
+
+.featured p{
+    margin-bottom:25px;
+    line-height:1.7;
+}
+
+/* SCHEDULE */
+
+.schedule{
+    background:#eaf1ff;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 5px 15px #cbd5e1;
+}
+
+th,td{
+    padding:18px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+th{
+    background:#172554;
+    color:white;
+}
+
+tr:hover{
+    background:#eff6ff;
+}
+
+/* REGISTRATION */
+
+.registration{
+    background:#172554;
+    color:white;
+    text-align:center;
+}
+
+.registration .heading h2{
+    color:white;
+}
+
+.registration form{
+    background:white;
+    padding:30px;
+    max-width:520px;
+    margin:auto;
+    border-radius:12px;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:13px;
+    margin:10px 0;
+    border:1px solid #cbd5e1;
+    border-radius:6px;
+    outline:none;
+}
+
+input:focus,select:focus,textarea:focus{
+    border-color:#2563eb;
+}
+
+button{
+    background:#4338ca;
+    color:white;
+    padding:14px 35px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#2563eb;
+}
+
+/* SPONSORS */
+
+.sponsors{
+    text-align:center;
+    background:white;
+}
+
+.sponsor-list{
+    display:flex;
+    justify-content:center;
+    gap:45px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.sponsor-list h3{
+    color:#475569;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0b1228;
+    color:white;
+    text-align:center;
+    padding:35px 15px;
+    line-height:2;
+}
+
+footer a{
+    color:#38bdf8;
+    text-decoration:none;
+    margin:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>FEST<span>ORA</span> 2026</h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#events">Events</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#register">Register</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+
+<div class="hero" id="home">
+    <div>
+        <h2>NEXORA 2026</h2>
+        <p>
+        THE ULTIMATE COLLEGE FESTIVAL<br>
+        Innovation | Creativity | Entertainment
+        </p>
+        <a href="#register" class="btn">Join The Celebration</a>
+    </div>
+</div>
+
+<!-- ABOUT SECTION -->
+
+<section class="about" id="about">
+
+    <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=900"
+    alt="College festival">
+
+    <div class="about-text">
+        <h2>About Our Fest</h2>
+
+        <p>
+        FESTORA 2026 is a grand college festival that
+        brings students together to explore their talents,
+        develop skills and create unforgettable memories.
+        </p>
+
+        <p>
+        Experience exciting competitions, technical
+        challenges, cultural performances and interactive
+        workshops in one amazing celebration.
+        </p>
+    </div>
+
+</section>
+
+<!-- EVENTS SECTION -->
+
+<section id="events">
+
+    <div class="heading">
+        <h2>Explore Our Events</h2>
+        <p>Discover your passion and showcase your talent.</p>
+    </div>
+
+    <div class="events">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=700">
+            <div class="card-content">
+                <h3>Technical Events</h3>
+                <p>Coding contests, hackathons, AI challenges
+                and project exhibitions.</p>
+                <a href="#register">Explore Events →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=700">
+            <div class="card-content">
+                <h3>Cultural Events</h3>
+                <p>Dance, singing, music, fashion shows
+                and creative performances.</p>
+                <a href="#register">Explore Events →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=700">
+            <div class="card-content">
+                <h3>Workshops</h3>
+                <p>Learn modern technologies, web development
+                and artificial intelligence.</p>
+                <a href="#register">Explore Events →</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FEATURED EVENT -->
+
+<section class="featured">
+
+    <h2>Special Attraction – Tech Expo 2026</h2>
+
+    <p>
+    Showcase innovative projects, discover future technologies
+    and connect with creative minds.
+    <br>
+    Date: 18 December 2026 | Venue: Main Auditorium
+    </p>
+
+    <a href="#register" class="btn">Participate Now</a>
+
+</section>
+
+<!-- SCHEDULE -->
+
+<section class="schedule" id="schedule">
+
+    <div class="heading">
+        <h2>Event Schedule</h2>
+        <p>Plan your festival experience.</p>
+    </div>
+
+    <table>
+
+        <tr>
+            <th>Date</th>
+            <th>Event</th>
+            <th>Time</th>
+            <th>Venue</th>
+        </tr>
+
+        <tr>
+            <td>18 Dec</td>
+            <td>Tech Expo</td>
+            <td>09:00 AM</td>
+            <td>Seminar Hall</td>
+        </tr>
+
+        <tr>
+            <td>19 Dec</td>
+            <td>Cultural Fest</td>
+            <td>10:00 AM</td>
+            <td>Main Stage</td>
+        </tr>
+
+        <tr>
+            <td>20 Dec</td>
+            <td>Workshops</td>
+            <td>11:00 AM</td>
+            <td>Computer Lab</td>
+        </tr>
+
+        <tr>
+            <td>21 Dec</td>
+            <td>Grand Finale</td>
+            <td>05:00 PM</td>
+            <td>Open Auditorium</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- REGISTRATION -->
+
+<section class="registration" id="register">
+
+    <div class="heading">
+        <h2>Register For The Fest</h2>
+        <p>Be a part of the biggest celebration!</p>
+    </div>
+
+    <form>
+
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="email" placeholder="Email Address" required>
+
+        <input type="text" placeholder="College Name" required>
+
+        <input type="tel" placeholder="Mobile Number" required>
+
+        <select required>
+            <option value="">Choose Your Event</option>
+            <option>Technical Events</option>
+            <option>Cultural Events</option>
+            <option>Workshops</option>
+            <option>Tech Expo</option>
+        </select>
+
+        <textarea rows="4"
+        placeholder="Why do you want to participate?"></textarea>
+
+        <button type="submit">Submit Registration</button>
+
+    </form>
+
+</section>
+
+<!-- SPONSORS -->
+
+<section class="sponsors">
+
+    <div class="heading">
+        <h2>Our Event Partners</h2>
+        <p>Our success is powered by our supporters.</p>
+    </div>
+
+    <div class="sponsor-list">
+        <h3>TECHNOVA</h3>
+        <h3>INNOVATE</h3>
+        <h3>FUTURE TECH</h3>
+        <h3>EDU WORLD</h3>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>FESTORA 2026</h2>
+
+    <p>Creating Memories. Celebrating Talents.</p>
+
+    <p>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#register">Register</a>
+    </p>
+
+    <p>Contact: festora2026@gmail.com</p>
+
+    <p>© 2026 FESTORA. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
